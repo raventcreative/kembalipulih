@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kembali Pulih — Datang Bahagia, Pulang Bahagia</title>
+  <meta name="description" content="Kembali Pulih adalah platform edukasi dan healing berbasis kebahagiaan bersama Pak Andi — Happiness Expert. Belajar mengubah sudut pandang, berdamai dengan masa lalu, dan kembali bahagia hari ini." />
+  <meta name="theme-color" content="#f1f0e8" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kembali Pulih — Datang Bahagia, Pulang Bahagia" />
+  <meta property="og:description" content="Platform edukasi & healing berbasis kebahagiaan bersama Pak Andi, Happiness Expert. Untuk kamu yang ingin berdamai dengan masa lalu dan kembali bahagia." />
+  <meta property="og:locale" content="id_ID" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Fonts: Cormorant Garamond (display) + Manrope (UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="btn btn-light" style="position:absolute;left:-9999px;top:0;z-index:200" onfocus="this.style.left='12px';this.style.top='12px'" onblur="this.style.left='-9999px'">Lewati ke konten</a>
+
+  <!-- Reusable butterfly mark (currentColor) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="bf-shape" viewBox="25 19 150 150">
+      <g fill="currentColor" fill-rule="evenodd">
+        <path d="M100 50 C103 60 104.2 82 103.2 108 C102.4 128 100.7 150 100 163 C99.3 150 97.6 128 96.8 108 C95.8 82 97 60 100 50 Z"/>
+        <path d="M100 66 C112 42 133 28 152 26 C160 44 157 70 142 86 C126 98 114 96 100 94 Z M103 74 C117 70 131 64 150 45 C140 71 123 85 106 90 Z"/>
+        <path d="M100 100 C116 100 138 108 146 130 C152 148 140 162 122 160 C110 158.5 101 146 100 126 Z M104 112 C117 118 131 132 139 152 C124 140 110 128 104 116 Z"/>
+        <path d="M100 56 C108 44 116 37 123 33" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="124.5" cy="32" r="3.4"/>
+        <g transform="matrix(-1 0 0 1 200 0)">
+          <path d="M100 66 C112 42 133 28 152 26 C160 44 157 70 142 86 C126 98 114 96 100 94 Z M103 74 C117 70 131 64 150 45 C140 71 123 85 106 90 Z"/>
+          <path d="M100 100 C116 100 138 108 146 130 C152 148 140 162 122 160 C110 158.5 101 146 100 126 Z M104 112 C117 118 131 132 139 152 C124 140 110 128 104 116 Z"/>
+          <path d="M100 56 C108 44 116 37 123 33" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="124.5" cy="32" r="3.4"/>
+        </g>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#" class="brand" aria-label="Kembali Pulih — beranda">
+        <svg class="mark bf" aria-hidden="true" focusable="false"><use href="#bf-shape"></use></svg>
+        <span class="wordmark"><span>Kembali</span><span>Pulih</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#pendekatan">Pendekatan</a></li>
+          <li><a href="#untukkamu">Untuk Kamu</a></li>
+          <li><a href="#program">Program</a></li>
+          <li><a href="#cerita">Cerita</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="#mulai" class="btn btn-primary btn-sm">Ebook Gratis</a>
+        </div>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <span class="glow one"></span>
+        <span class="glow two"></span>
+      </div>
+      <svg class="hero-watermark bf" aria-hidden="true" focusable="false"><use href="#bf-shape"></use></svg>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">Happiness · Healing · Hypnotherapy</p>
+            <p class="hero-tagline reveal" data-d="1">Datang Bahagia, Pulang Bahagia.</p>
+            <h1 class="reveal" data-d="1">Berdamai dengan masa lalu,<br />berhenti takut <span class="accent">hari esok.</span></h1>
+            <p class="lead reveal" data-d="2">Dua sumber stres terbesar manusia adalah menyesali yang sudah lewat dan menakuti yang belum datang. Di Kembali Pulih, kamu belajar mengubah sudut pandang — supaya bisa kembali bahagia hari ini, apa pun keadaanmu.</p>
+            <div class="hero-actions reveal" data-d="3">
+              <a href="#mulai" class="btn btn-primary">Unduh Ebook Gratis <span class="arrow" aria-hidden="true">→</span></a>
+              <a href="#program" class="btn btn-ghost">Lihat Program</a>
+            </div>
+            <div class="hero-trust reveal" data-d="4">
+              <span class="avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 13c2.5 0 4.5-2 4.5-4.5S14.5 4 12 4 7.5 6 7.5 8.5 9.5 13 12 13Z"/><path d="M5 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5"/></svg>
+              </span>
+              <span>Dibimbing <strong style="color:var(--olive)">Pak Andi</strong> — Happiness Expert berbasis hipnoterapi</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" data-d="2">
+            <div class="hero-card">
+              <div class="photo-ph">
+                <span class="figure" aria-hidden="true">
+                  <svg viewBox="0 0 200 240" fill="currentColor"><path d="M100 96c20 0 35-16 35-37S120 22 100 22 65 38 65 59s15 37 35 37Zm0 14c-34 0-62 21-62 49v20h124v-20c0-28-28-49-62-49Z"/></svg>
+                </span>
+              </div>
+              <span class="ph-tag">Foto Pak Andi · placeholder</span>
+              <div class="quote-chip">
+                <p>"Bahagia itu bukan kondisi yang kamu tunggu. Itu kondisi yang kamu pilih."</p>
+                <span>— Pak Andi</span>
+              </div>
+            </div>
+            <div class="hero-float top">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m20 6-11 11-5-5"/></svg></span>
+              <span><strong>2 jam</strong><small>Sesi seminar mendalam</small></span>
+            </div>
+            <div class="hero-float bottom">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg></span>
+              <span><strong>Dari hati ke hati</strong><small>Bukan podium ke penonton</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MARQUEE STRIP ===================== -->
+    <div class="strip" aria-hidden="true">
+      <div class="track">
+        <span>Transformasi</span><span>Kehangatan</span><span>Kepercayaan</span><span>Keberanian</span><span>Syukur</span>
+        <span>Transformasi</span><span>Kehangatan</span><span>Kepercayaan</span><span>Keberanian</span><span>Syukur</span>
+      </div>
+    </div>
+
+    <!-- ===================== TENTANG ===================== -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="eyebrow">01 — Brand Story</p>
+            <h2 style="margin-top:var(--m)">Tentang Kembali Pulih</h2>
+          </div>
+          <div class="about-statement reveal" data-d="1">
+            <p class="lead">Kembali Pulih adalah platform edukasi dan personal brand berbasis kebahagiaan, penyembuhan, dan perubahan sudut pandang hidup. Dipimpin oleh Pak Andi — Happiness Expert dengan latar hipnoterapi — kami hadir untuk membantu siapa pun memandang ulang masalah hidupnya.</p>
+            <p>Filosofi utama kami sederhana: <strong>kebahagiaan bukan tujuan akhir, melainkan kondisi yang menarik hal-hal baik ke dalam hidup seseorang.</strong> Masalah yang terlihat seperti musibah sering kali bisa dibaca ulang sebagai kesempatan, pelajaran, atau alasan untuk bersyukur.</p>
+            <div class="about-pull">
+              <p>"Kamu nggak harus punya jawaban atas semua pertanyaan hidupmu sekarang."</p>
+              <span>Filosofi Kembali Pulih</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nilai Inti -->
+        <div class="values reveal" data-d="2">
+          <div class="value">
+            <span class="num">01</span>
+            <h4>Transformasi</h4>
+            <p>Setiap pertemuan membawa perubahan nyata dalam cara pandang seseorang.</p>
+          </div>
+          <div class="value">
+            <span class="num">02</span>
+            <h4>Kehangatan</h4>
+            <p>Berbicara dari hati ke hati, bukan dari podium ke penonton.</p>
+          </div>
+          <div class="value">
+            <span class="num">03</span>
+            <h4>Kepercayaan</h4>
+            <p>Ilmu berbasis pengalaman nyata, bukan teori kosong semata.</p>
+          </div>
+          <div class="value">
+            <span class="num">04</span>
+            <h4>Keberanian</h4>
+            <p>Mengakui luka adalah langkah pertama menuju pulih.</p>
+          </div>
+          <div class="value">
+            <span class="num">05</span>
+            <h4>Syukur</h4>
+            <p>Setiap kondisi hidup punya alasan untuk disyukuri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PENDEKATAN ===================== -->
+    <section class="section" id="pendekatan" style="background:var(--ivory-mid)">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">02 — Pendekatan</p>
+          <h2>Bukan menambah beban,<br />tapi mengubah cara memikulnya</h2>
+          <p>Kami tidak menjanjikan hidupmu berubah 180 derajat dalam semalam. Yang kami bantu adalah satu hal paling menentukan: sudut pandangmu terhadap apa yang sedang kamu alami.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num">01</span>
+            <span class="step-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/></svg></span>
+            <h3>Sadari</h3>
+            <p>Mengenali apa yang sebenarnya sedang kamu rasakan — tanpa menghakimi diri sendiri.</p>
+          </div>
+          <div class="step reveal" data-d="1">
+            <span class="step-num">02</span>
+            <span class="step-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg></span>
+            <h3>Terima</h3>
+            <p>Mengakui luka dengan jujur. Menerima bukan berarti kalah — ini langkah pertama menuju pulih.</p>
+          </div>
+          <div class="step reveal" data-d="2">
+            <span class="step-num">03</span>
+            <span class="step-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.5-6.5-1.4 1.4M7.9 16.1l-1.4 1.4m0-11.4 1.4 1.4m8.2 8.2 1.4 1.4"/><circle cx="12" cy="12" r="4"/></svg></span>
+            <h3>Ubah Sudut Pandang</h3>
+            <p>Membaca ulang masalah sebagai kesempatan, pelajaran, atau alasan untuk bersyukur.</p>
+          </div>
+          <div class="step reveal" data-d="3">
+            <span class="step-num">04</span>
+            <span class="step-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c1.5 4 4 5 7 6-3 1-5.5 2-7 6-1.5-4-4-5-7-6 3-1 5.5-2 7-6Z"/></svg></span>
+            <h3>Kembali Pulih</h3>
+            <p>Memilih bahagia hari ini, lalu menjaganya lewat afirmasi dan kebiasaan kecil yang berkelanjutan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== UNTUK KAMU (Content Pillars) ===================== -->
+    <section class="section" id="untukkamu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 — Untuk Kamu</p>
+          <h2>Empat hal yang paling sering bikin sesak</h2>
+          <p>Konten dan program Kembali Pulih dirancang dekat dengan kehidupan nyata. Mungkin salah satu dari ini sedang kamu rasakan sekarang.</p>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar p1 reveal">
+            <span class="badge">Paling banyak ditanya</span>
+            <span class="pct">40%</span>
+            <h3>Jodoh &amp; Hubungan</h3>
+            <div class="tags">
+              <span>Toxic relationship</span><span>Move on</span><span>Red flag</span><span>Sembuh dari selingkuh</span><span>Self-worth</span>
+            </div>
+            <p class="reframe">"Kamu diselingkuhi? Ini bukan musibah. Ini kesempatan yang selama ini kamu nggak tahu kamu butuhkan."</p>
+          </article>
+
+          <article class="pillar p2 reveal" data-d="1">
+            <span class="pct">30%</span>
+            <h3>Keluarga &amp; Rumah Tangga</h3>
+            <div class="tags">
+              <span>Generasi sandwich</span><span>Orang tua toxic</span><span>Luka masa kecil</span><span>Pernikahan redup</span><span>Parenting sadar</span>
+            </div>
+            <p class="reframe">"Kalau pulang ke rumah selalu bikin kamu sesak napas — itu bukan dramatis."</p>
+          </article>
+
+          <article class="pillar p3 reveal" data-d="2">
+            <span class="pct">20%</span>
+            <h3>Kesehatan &amp; Stres</h3>
+            <div class="tags">
+              <span>Overthinking</span><span>Anxiety</span><span>Burnout kerja</span><span>Self-care realistis</span><span>Detox sosmed</span>
+            </div>
+            <p class="reframe">"Overthinking itu bukan karena kamu lemah. Itu karena otakmu belum dapat rasa aman yang cukup."</p>
+          </article>
+
+          <article class="pillar p4 reveal" data-d="3">
+            <span class="badge">Termasuk audiens pria</span>
+            <span class="pct">10%</span>
+            <h3>Kesuksesan &amp; Rezeki</h3>
+            <div class="tags">
+              <span>Mindset rezeki</span><span>Frekuensi positif</span><span>Lepas dari pola gagal</span><span>Bisnis &amp; mental health</span>
+            </div>
+            <p class="reframe">"Kamu udah kerja keras, tapi rezeki nggak datang-datang? Mungkin frekuensimu."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROGRAM / FUNNEL ===================== -->
+    <section class="section" id="program" style="background:var(--ivory-mid)">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">04 — Program</p>
+          <h2>Perjalananmu menuju pulih</h2>
+          <p>Mulai dari langkah kecil yang gratis, sampai pendampingan personal. Kamu nggak harus loncat jauh — satu langkah hari ini lebih baik dari diam menunggu sempurna.</p>
+        </div>
+
+        <div class="programs">
+          <article class="program reveal">
+            <div class="program-top">
+              <span class="program-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 5a2 2 0 0 1 2-2h8l6 6v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span>
+              <span class="step-label">Langkah 1 · Gratis</span>
+            </div>
+            <h3>Ebook "Kembali Bahagia"</h3>
+            <p>Panduan ringkas untuk mulai berdamai dengan masa lalu dan menata ulang sudut pandang. Lead magnet gratis untuk titik mulai.</p>
+            <div class="price">Gratis</div>
+            <div class="program-cta"><a href="#mulai" class="text-link">Unduh sekarang <span aria-hidden="true">→</span></a></div>
+          </article>
+
+          <article class="program reveal" data-d="1">
+            <div class="program-top">
+              <span class="program-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+              <span class="step-label">Langkah 2 · Komunitas</span>
+            </div>
+            <h3>WhatsApp Channel</h3>
+            <p>Afirmasi harian, insight singkat, dan pengingat hangat langsung ke genggamanmu. Tempat memanaskan hati sebelum melangkah lebih jauh.</p>
+            <div class="price">Gratis</div>
+            <div class="program-cta"><a href="#" class="text-link" data-placeholder>Gabung channel <span aria-hidden="true">→</span></a></div>
+          </article>
+
+          <article class="program featured reveal" data-d="2">
+            <div class="program-top">
+              <span class="program-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+              <span class="step-label" style="color:var(--amber-light)">Langkah 3 · Webinar</span>
+            </div>
+            <h3>Webinar Kembali Pulih</h3>
+            <p>Sesi online ringan dan mudah dijangkau untuk merasakan langsung cara Pak Andi membongkar blind spot di balik masalahmu.</p>
+            <div class="price">Rp9.000 <small>/ sesi</small></div>
+            <div class="program-cta"><a href="#" class="text-link" data-placeholder>Daftar webinar <span aria-hidden="true">→</span></a></div>
+          </article>
+
+          <article class="program reveal">
+            <div class="program-top">
+              <span class="program-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+              <span class="step-label">Langkah 4 · Offline</span>
+            </div>
+            <h3>Seminar Offline</h3>
+            <p>Pengalaman healing tatap muka minimal 2 jam dengan ambience yang mendukung — sesi "dream awakening" yang menyentuh dan menggugah.</p>
+            <div class="price">Surabaya <small>· batch perdana</small></div>
+            <div class="program-cta"><a href="#" class="text-link" data-placeholder>Daftar tunggu <span aria-hidden="true">→</span></a></div>
+          </article>
+
+          <article class="program reveal" data-d="1">
+            <div class="program-top">
+              <span class="program-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3a7 7 0 0 0-7 7c0 2.5 1.3 4 2.5 5.2.8.8 1.5 1.6 1.5 2.8h6c0-1.2.7-2 1.5-2.8C17.7 14 19 12.5 19 10a7 7 0 0 0-7-7Z"/><path d="M9 21h6"/></svg></span>
+              <span class="step-label">Langkah 5 · Personal</span>
+            </div>
+            <h3>Konsultasi 1-on-1</h3>
+            <p>Pendampingan personal untuk problem relationship, pernikahan, rumah tangga, dan pemulihan emosional yang lebih dalam.</p>
+            <div class="price">Personal <small>· by appointment</small></div>
+            <div class="program-cta"><a href="#" class="text-link" data-placeholder>Booking sesi <span aria-hidden="true">→</span></a></div>
+          </article>
+
+          <article class="program reveal" data-d="2">
+            <div class="program-top">
+              <span class="program-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-7h1a2 2 0 0 1 2 2ZM3 19a2 2 0 0 0 2 2h1v-7H5a2 2 0 0 0-2 2Z"/></svg></span>
+              <span class="step-label">Berkelanjutan · Audio</span>
+            </div>
+            <h3>Audio Afirmasi</h3>
+            <p>Afirmasi harian dan audio menenangkan untuk menjaga frekuensi positifmu — teman tidur, teman pagi, teman pulih.</p>
+            <div class="price">Segera hadir</div>
+            <div class="program-cta"><a href="#mulai" class="text-link">Beri tahu saya <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+        <p class="funnel-note reveal">Tautan pendaftaran masih placeholder — siap dihubungkan ke channel &amp; halaman pendaftaran aslimu kapan saja.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PAK ANDI ===================== -->
+    <section class="section andi" id="sosok">
+      <div class="container">
+        <div class="andi-grid">
+          <div class="andi-photo reveal" aria-hidden="true">
+            <span class="ph-tag">Foto · placeholder</span>
+            <span class="figure">
+              <svg viewBox="0 0 200 240" fill="currentColor"><path d="M100 96c20 0 35-16 35-37S120 22 100 22 65 38 65 59s15 37 35 37Zm0 14c-34 0-62 21-62 49v20h124v-20c0-28-28-49-62-49Z"/></svg>
+            </span>
+            <div class="name-plate">
+              <strong>Pak Andi</strong>
+              <span>Happiness Expert</span>
+            </div>
+          </div>
+          <div class="andi-body reveal" data-d="1">
+            <p class="eyebrow">05 — Sosok</p>
+            <h2>Pak Andi, Happiness Expert</h2>
+            <p class="lead">Seorang pembimbing yang bicara dari pengalaman, bukan dari buku teks. Dengan latar hipnoterapi, Pak Andi membantu orang mengubah cara pandang terhadap masalah hidup agar bisa kembali bahagia.</p>
+            <p>Gaya bicaranya santai dan masuk ke hati — seperti teman dekat yang dipercaya, bukan dokter atau profesor. Tetap punya kedalaman, tanpa menggurui. Karena baginya, setiap kata seharusnya menguatkan, bukan menghakimi.</p>
+            <div class="andi-creds">
+              <div class="cred"><strong>Hipnoterapi</strong><span>Pendekatan utama</span></div>
+              <div class="cred"><strong>2 jam+</strong><span>Sesi seminar mendalam</span></div>
+              <div class="cred"><strong>1-on-1</strong><span>Pendampingan personal</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERITA / TESTIMONI ===================== -->
+    <section class="section" id="cerita">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="eyebrow">06 — Cerita</p>
+          <h2>Mereka memilih untuk pulih</h2>
+          <p>Setiap perjalanan berbeda. Tapi semuanya berawal dari satu langkah kecil: berani jujur pada diri sendiri.</p>
+        </div>
+
+        <div class="testi-grid">
+          <figure class="testi reveal">
+            <div class="stars" aria-label="5 dari 5">★★★★★</div>
+            <blockquote><p>"Aku kira aku harus move on dalam tiga bulan. Ternyata yang aku butuhkan cuma izin untuk pelan-pelan. Lega banget rasanya."</p></blockquote>
+            <figcaption class="who"><span class="ava">R</span><span><strong>R. — 28 th</strong><span>Surabaya</span></span></figcaption>
+          </figure>
+
+          <figure class="testi reveal" data-d="1">
+            <div class="stars" aria-label="5 dari 5">★★★★★</div>
+            <blockquote><p>"Overthinking-ku berkurang setelah ngerti akarnya. Bukan karena aku lemah, tapi karena aku belum merasa cukup aman."</p></blockquote>
+            <figcaption class="who"><span class="ava">N</span><span><strong>N. — 31 th</strong><span>Jakarta</span></span></figcaption>
+          </figure>
+
+          <figure class="testi reveal" data-d="2">
+            <div class="stars" aria-label="5 dari 5">★★★★★</div>
+            <blockquote><p>"Cara Pak Andi membaca ulang masalahku bikin aku nangis, tapi nangis yang melegakan. Pulang dengan hati yang lebih ringan."</p></blockquote>
+            <figcaption class="who"><span class="ava">D</span><span><strong>D. — 26 th</strong><span>Sidoarjo</span></span></figcaption>
+          </figure>
+        </div>
+        <p class="testi-disclaimer reveal">Catatan: testimoni di atas adalah contoh placeholder untuk tata letak, siap diganti dengan cerita peserta yang sesungguhnya.</p>
+      </div>
+    </section>
+
+    <!-- ===================== QUOTE BAND ===================== -->
+    <section class="section band" id="band">
+      <div class="container">
+        <div class="ornament reveal" aria-hidden="true"><span></span><span></span><span></span></div>
+        <blockquote class="reveal" data-d="1">Satu langkah kecil hari ini, lebih baik dari diam <span class="hl">menunggu sempurna.</span></blockquote>
+        <cite class="reveal" data-d="2">— Filosofi Kembali Pulih</cite>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="reveal">
+            <p class="eyebrow">07 — FAQ</p>
+            <h2 style="margin-top:var(--m)">Pertanyaan yang sering muncul</h2>
+            <p style="margin-top:var(--m)">Masih ragu? Wajar. Beberapa hal ini mungkin sedang ada di kepalamu juga.</p>
+          </div>
+
+          <div class="faq-list reveal" data-d="1">
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Apakah Kembali Pulih pengganti terapi atau layanan medis?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a"><div class="faq-a-inner"><p>Bukan. Kembali Pulih adalah ruang edukasi, coaching, dan healing untuk membantu mengubah sudut pandang. Untuk kondisi kesehatan mental yang membutuhkan penanganan klinis, kami selalu menyarankan untuk tetap berkonsultasi dengan psikolog atau psikiater profesional.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Kontennya untuk perempuan saja?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a"><div class="faq-a-inner"><p>Fokus komunikasi kami memang banyak menyentuh perempuan usia 25–35 tahun, tapi materinya relevan untuk siapa pun. Topik seperti rezeki, mindset, dan kesehatan mental juga dirancang dekat dengan audiens pria.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Saya pemula dan bingung mulai dari mana.<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a"><div class="faq-a-inner"><p>Mulai dari yang paling ringan: unduh ebook gratis dan gabung WhatsApp Channel. Dari situ kamu bisa lanjut ke webinar Rp9.000, lalu seminar offline atau konsultasi 1-on-1 sesuai kebutuhanmu. Nggak perlu loncat jauh.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Apa yang membuat pendekatan ini berbeda?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a"><div class="faq-a-inner"><p>Kami tidak menjual harapan palsu atau klaim berlebihan. Pendekatannya hangat, jujur, dan manusiawi — berbasis pengalaman nyata dan perubahan sudut pandang, bukan teori kosong. Tujuannya menguatkan, bukan menghakimi.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">Seminar offline-nya di mana dan berapa lama?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a"><div class="faq-a-inner"><p>Batch perdana direncanakan di Surabaya, dengan durasi minimal sekitar 2 jam karena materi mental health butuh proses dan kedalaman. Jadwal dan lokasi detail akan diumumkan lewat WhatsApp Channel.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LEAD MAGNET / FINAL CTA ===================== -->
+    <section class="section cta-final" id="mulai">
+      <div class="container">
+        <div class="cta-card reveal">
+          <span class="glow"></span>
+          <svg class="mark-bg bf" aria-hidden="true" focusable="false"><use href="#bf-shape"></use></svg>
+          <div class="copy">
+            <p class="eyebrow">08 — Mulai</p>
+            <h2>Ambil ebook gratismu,<br />mulai langkah kecil hari ini</h2>
+            <p>Masukkan namamu dan kami kirimkan ebook <em>"Kembali Bahagia"</em> — titik mulai untuk berdamai dengan masa lalu dan menata ulang sudut pandang.</p>
+            <span class="gift">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13M12 8S10 3 7.5 4.5 9.5 8 12 8Zm0 0s2-5 4.5-3.5S14.5 8 12 8Z"/></svg>
+              Gratis · langsung ke emailmu
+            </span>
+          </div>
+
+          <form class="lead-form" id="leadForm" novalidate>
+            <div class="form-fields">
+              <div class="field">
+                <label for="lf-name">Nama panggilan</label>
+                <input type="text" id="lf-name" name="name" placeholder="Mau dipanggil siapa?" autocomplete="given-name" required />
+              </div>
+              <div class="field">
+                <label for="lf-email">Email</label>
+                <input type="email" id="lf-email" name="email" placeholder="nama@email.com" autocomplete="email" required />
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim Ebook Gratis <span class="arrow" aria-hidden="true">→</span></button>
+              <p class="fine">Dengan mendaftar, kamu setuju menerima konten dari Kembali Pulih. Bisa berhenti kapan saja.</p>
+            </div>
+            <div class="form-success" role="status" aria-live="polite">
+              <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m20 6-11 11-5-5"/></svg></span>
+              <h3>Terima kasih sudah memilih untuk mulai.</h3>
+              <p>Ini demo front-end — sambungkan ke layanan email kamu untuk pengiriman otomatis ebook-nya.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a href="#" class="brand" aria-label="Kembali Pulih">
+            <svg class="mark bf" aria-hidden="true" focusable="false"><use href="#bf-shape"></use></svg>
+            <span class="wordmark"><span>Kembali</span><span>Pulih</span></span>
+          </a>
+          <p>Platform edukasi &amp; healing berbasis kebahagiaan. Membantu siapa pun memandang ulang masalah hidupnya dan kembali bahagia.</p>
+          <p class="tagline">Datang Bahagia, Pulang Bahagia.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Jelajahi</h4>
+          <a href="#tentang">Tentang</a>
+          <a href="#pendekatan">Pendekatan</a>
+          <a href="#untukkamu">Untuk Kamu</a>
+          <a href="#cerita">Cerita</a>
+        </div>
+        <div class="footer-col">
+          <h4>Program</h4>
+          <a href="#mulai">Ebook Gratis</a>
+          <a href="#program">WhatsApp Channel</a>
+          <a href="#program">Webinar Rp9.000</a>
+          <a href="#program">Konsultasi 1-on-1</a>
+        </div>
+        <div class="footer-col">
+          <h4>Terhubung</h4>
+          <a href="https://instagram.com/kembalipulih_id" data-placeholder>Instagram</a>
+          <a href="https://tiktok.com/@kembalipulih_id" data-placeholder>TikTok</a>
+          <a href="#program" data-placeholder>WhatsApp Channel</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Kembali Pulih. Hak cipta dilindungi.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/kembalipulih_id" aria-label="Instagram" data-placeholder>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://tiktok.com/@kembalipulih_id" aria-label="TikTok" data-placeholder>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.7 3.9 4 4.2v3c-1.5.1-2.9-.3-4-1v6.3A6 6 0 1 1 10 9.6v3.2a2.9 2.9 0 1 0 2 2.8V3h4Z"/></svg>
+          </a>
+          <a href="#program" aria-label="WhatsApp Channel" data-placeholder>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">Kembali Pulih adalah layanan edukasi, coaching, dan healing — bukan pengganti diagnosis, terapi, atau layanan medis profesional. Jika kamu sedang mengalami krisis atau membutuhkan penanganan klinis, mohon hubungi tenaga kesehatan mental berlisensi.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
