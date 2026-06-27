@@ -7,6 +7,10 @@
   var doc = document;
   var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  /* Progressive enhancement flag: CSS collapses FAQ panels only when .js is present,
+     so answers stay readable if JavaScript is disabled. */
+  doc.documentElement.classList.add("js");
+
   /* ---------- Current year ---------- */
   var yearEl = doc.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -74,14 +78,16 @@
     .filter(Boolean);
 
   if (sections.length && "IntersectionObserver" in window) {
+    var visible = {};
     var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          var id = "#" + entry.target.id;
-          navLinks.forEach(function (a) {
-            a.classList.toggle("active", a.getAttribute("href") === id);
-          });
-        }
+      entries.forEach(function (entry) { visible[entry.target.id] = entry.isIntersecting; });
+      // Pick the topmost visible observed section; clear all when none (hero / footer / CTA).
+      var activeId = null;
+      for (var i = 0; i < sections.length; i++) {
+        if (visible[sections[i].id]) { activeId = "#" + sections[i].id; break; }
+      }
+      navLinks.forEach(function (a) {
+        a.classList.toggle("active", activeId !== null && a.getAttribute("href") === activeId);
       });
     }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
     sections.forEach(function (s) { spy.observe(s); });
@@ -89,40 +95,42 @@
 
   /* ---------- FAQ accordion ---------- */
   var faqItems = Array.prototype.slice.call(doc.querySelectorAll(".faq-item"));
+  // aria-expanded lives on the BUTTON (valid target); CSS drives icon + panel visibility from it.
+  function setFaq(btn, panel, open) {
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    panel.style.height = open ? panel.firstElementChild.offsetHeight + "px" : "0px";
+  }
   faqItems.forEach(function (item) {
     var btn = item.querySelector(".faq-q");
     var panel = item.querySelector(".faq-a");
     if (!btn || !panel) return;
     btn.addEventListener("click", function () {
-      var isOpen = item.getAttribute("aria-expanded") === "true";
+      var isOpen = btn.getAttribute("aria-expanded") === "true";
       // close others
       faqItems.forEach(function (other) {
         if (other !== item) {
-          other.setAttribute("aria-expanded", "false");
           var ob = other.querySelector(".faq-q");
           var op = other.querySelector(".faq-a");
-          if (ob) ob.setAttribute("aria-expanded", "false");
-          if (op) op.style.height = "0px";
+          if (ob && op) setFaq(ob, op, false);
         }
       });
-      if (isOpen) {
-        item.setAttribute("aria-expanded", "false");
-        btn.setAttribute("aria-expanded", "false");
-        panel.style.height = "0px";
-      } else {
-        item.setAttribute("aria-expanded", "true");
-        btn.setAttribute("aria-expanded", "true");
-        panel.style.height = panel.firstElementChild.offsetHeight + "px";
-      }
+      setFaq(btn, panel, !isOpen);
     });
   });
-  // recompute open panel height on resize
+  // recompute open panel height on resize (rAF-throttled to avoid layout thrash)
+  var faqResizeScheduled = false;
   window.addEventListener("resize", function () {
-    faqItems.forEach(function (item) {
-      if (item.getAttribute("aria-expanded") === "true") {
+    if (faqResizeScheduled) return;
+    faqResizeScheduled = true;
+    requestAnimationFrame(function () {
+      faqResizeScheduled = false;
+      faqItems.forEach(function (item) {
+        var btn = item.querySelector(".faq-q");
         var panel = item.querySelector(".faq-a");
-        if (panel) panel.style.height = panel.firstElementChild.offsetHeight + "px";
-      }
+        if (btn && panel && btn.getAttribute("aria-expanded") === "true") {
+          panel.style.height = panel.firstElementChild.offsetHeight + "px";
+        }
+      });
     });
   });
 
@@ -133,16 +141,20 @@
       e.preventDefault();
       var name = form.querySelector("#lf-name");
       var email = form.querySelector("#lf-email");
-      var valid = true;
+      var firstInvalid = null;
       [name, email].forEach(function (input) {
-        if (!input.value.trim() || (input.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value))) {
-          input.style.borderColor = "var(--amber-light)";
-          valid = false;
+        var bad = !input.value.trim() || (input.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value));
+        var err = doc.getElementById(input.id + "-err");
+        if (bad) {
+          input.setAttribute("aria-invalid", "true");
+          if (err) err.classList.add("show");
+          if (!firstInvalid) firstInvalid = input;
         } else {
-          input.style.borderColor = "";
+          input.removeAttribute("aria-invalid");
+          if (err) err.classList.remove("show");
         }
       });
-      if (!valid) return;
+      if (firstInvalid) { firstInvalid.focus(); return; } // move focus + announce via aria-describedby
       form.classList.add("is-success");
     });
   }
@@ -150,12 +162,11 @@
   /* ---------- Placeholder links: gentle notice ---------- */
   var placeholders = Array.prototype.slice.call(doc.querySelectorAll("[data-placeholder]"));
   placeholders.forEach(function (link) {
+    // Honor the attribute, not the href: any [data-placeholder] is intercepted,
+    // including ones with invented absolute URLs (Instagram/TikTok handles).
     link.addEventListener("click", function (e) {
-      var href = link.getAttribute("href");
-      if (!href || href === "#" || href.charAt(0) === "#") {
-        e.preventDefault();
-        flashToast("Tautan ini masih placeholder — siap dihubungkan ke channel aslimu.");
-      }
+      e.preventDefault();
+      flashToast("Tautan ini masih placeholder — siap dihubungkan ke channel aslimu.");
     });
   });
 

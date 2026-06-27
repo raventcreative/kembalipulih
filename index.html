@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <a href="#main" class="btn btn-light" style="position:absolute;left:-9999px;top:0;z-index:200" onfocus="this.style.left='12px';this.style.top='12px'" onblur="this.style.left='-9999px'">Lewati ke konten</a>
+  <a href="#main" class="skip-link btn btn-light">Lewati ke konten</a>
 
   <!-- Reusable butterfly mark (currentColor) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -144,7 +144,7 @@
           </div>
           <div class="about-statement reveal" data-d="1">
             <p class="lead">Kembali Pulih adalah platform edukasi dan personal brand berbasis kebahagiaan, penyembuhan, dan perubahan sudut pandang hidup. Dipimpin oleh Pak Andi — Happiness Expert dengan latar hipnoterapi — kami hadir untuk membantu siapa pun memandang ulang masalah hidupnya.</p>
-            <p>Filosofi utama kami sederhana: <strong>kebahagiaan bukan tujuan akhir, melainkan kondisi yang menarik hal-hal baik ke dalam hidup seseorang.</strong> Masalah yang terlihat seperti musibah sering kali bisa dibaca ulang sebagai kesempatan, pelajaran, atau alasan untuk bersyukur.</p>
+            <p>Filosofi utama kami sederhana: <strong>kebahagiaan bukan tujuan akhir, melainkan kondisi yang membuatmu lebih terbuka pada hal-hal baik dalam hidup.</strong> Masalah yang terlihat seperti musibah sering kali bisa dibaca ulang sebagai kesempatan, pelajaran, atau alasan untuk bersyukur.</p>
             <div class="about-pull">
               <p>"Kamu nggak harus punya jawaban atas semua pertanyaan hidupmu sekarang."</p>
               <span>Filosofi Kembali Pulih</span>
@@ -156,27 +156,27 @@
         <div class="values reveal" data-d="2">
           <div class="value">
             <span class="num">01</span>
-            <h4>Transformasi</h4>
+            <p class="value-title">Transformasi</p>
             <p>Setiap pertemuan membawa perubahan nyata dalam cara pandang seseorang.</p>
           </div>
           <div class="value">
             <span class="num">02</span>
-            <h4>Kehangatan</h4>
+            <p class="value-title">Kehangatan</p>
             <p>Berbicara dari hati ke hati, bukan dari podium ke penonton.</p>
           </div>
           <div class="value">
             <span class="num">03</span>
-            <h4>Kepercayaan</h4>
+            <p class="value-title">Kepercayaan</p>
             <p>Ilmu berbasis pengalaman nyata, bukan teori kosong semata.</p>
           </div>
           <div class="value">
             <span class="num">04</span>
-            <h4>Keberanian</h4>
+            <p class="value-title">Keberanian</p>
             <p>Mengakui luka adalah langkah pertama menuju pulih.</p>
           </div>
           <div class="value">
             <span class="num">05</span>
-            <h4>Syukur</h4>
+            <p class="value-title">Syukur</p>
             <p>Setiap kondisi hidup punya alasan untuk disyukuri.</p>
           </div>
         </div>
@@ -238,7 +238,7 @@
             <div class="tags">
               <span>Toxic relationship</span><span>Move on</span><span>Red flag</span><span>Sembuh dari selingkuh</span><span>Self-worth</span>
             </div>
-            <p class="reframe">"Kamu diselingkuhi? Ini bukan musibah. Ini kesempatan yang selama ini kamu nggak tahu kamu butuhkan."</p>
+            <p class="reframe">"Diselingkuhi itu sakit, dan rasa sakitmu valid. Tapi pelan-pelan, ini juga bisa jadi titik balik yang nggak pernah kamu duga."</p>
           </article>
 
           <article class="pillar p2 reveal" data-d="1">
@@ -266,7 +266,7 @@
             <div class="tags">
               <span>Mindset rezeki</span><span>Frekuensi positif</span><span>Lepas dari pola gagal</span><span>Bisnis &amp; mental health</span>
             </div>
-            <p class="reframe">"Kamu udah kerja keras, tapi rezeki nggak datang-datang? Mungkin frekuensimu."</p>
+            <p class="reframe">"Kamu udah kerja keras, tapi rezeki terasa seret? Mungkin yang perlu ditata dulu adalah cara kamu memandang diri dan keadaanmu."</p>
           </article>
         </div>
       </div>
@@ -343,7 +343,7 @@
               <span class="step-label">Berkelanjutan · Audio</span>
             </div>
             <h3>Audio Afirmasi</h3>
-            <p>Afirmasi harian dan audio menenangkan untuk menjaga frekuensi positifmu — teman tidur, teman pagi, teman pulih.</p>
+            <p>Afirmasi harian dan audio menenangkan untuk menjaga suasana hati yang lebih positif — teman tidur, teman pagi, teman pulih.</p>
             <div class="price">Segera hadir</div>
             <div class="program-cta"><a href="#mulai" class="text-link">Beri tahu saya <span aria-hidden="true">→</span></a></div>
           </article>
@@ -434,24 +434,24 @@
 
           <div class="faq-list reveal" data-d="1">
             <div class="faq-item">
-              <button class="faq-q" aria-expanded="false">Apakah Kembali Pulih pengganti terapi atau layanan medis?<span class="ic" aria-hidden="true"></span></button>
-              <div class="faq-a"><div class="faq-a-inner"><p>Bukan. Kembali Pulih adalah ruang edukasi, coaching, dan healing untuk membantu mengubah sudut pandang. Untuk kondisi kesehatan mental yang membutuhkan penanganan klinis, kami selalu menyarankan untuk tetap berkonsultasi dengan psikolog atau psikiater profesional.</p></div></div>
+              <button class="faq-q" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1">Apakah Kembali Pulih pengganti terapi atau layanan medis?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><div class="faq-a-inner"><p>Bukan. Kembali Pulih adalah ruang edukasi, coaching, dan healing untuk membantu mengubah sudut pandang. Untuk kondisi kesehatan mental yang membutuhkan penanganan klinis, kami selalu menyarankan untuk tetap berkonsultasi dengan psikolog atau psikiater profesional.</p></div></div>
             </div>
             <div class="faq-item">
-              <button class="faq-q" aria-expanded="false">Kontennya untuk perempuan saja?<span class="ic" aria-hidden="true"></span></button>
-              <div class="faq-a"><div class="faq-a-inner"><p>Fokus komunikasi kami memang banyak menyentuh perempuan usia 25–35 tahun, tapi materinya relevan untuk siapa pun. Topik seperti rezeki, mindset, dan kesehatan mental juga dirancang dekat dengan audiens pria.</p></div></div>
+              <button class="faq-q" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2">Kontennya untuk perempuan saja?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><div class="faq-a-inner"><p>Fokus komunikasi kami memang banyak menyentuh perempuan usia 25–35 tahun, tapi materinya relevan untuk siapa pun. Topik seperti rezeki, mindset, dan kesehatan mental juga dirancang dekat dengan audiens pria.</p></div></div>
             </div>
             <div class="faq-item">
-              <button class="faq-q" aria-expanded="false">Saya pemula dan bingung mulai dari mana.<span class="ic" aria-hidden="true"></span></button>
-              <div class="faq-a"><div class="faq-a-inner"><p>Mulai dari yang paling ringan: unduh ebook gratis dan gabung WhatsApp Channel. Dari situ kamu bisa lanjut ke webinar Rp9.000, lalu seminar offline atau konsultasi 1-on-1 sesuai kebutuhanmu. Nggak perlu loncat jauh.</p></div></div>
+              <button class="faq-q" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3">Saya pemula dan bingung mulai dari mana.<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><div class="faq-a-inner"><p>Mulai dari yang paling ringan: unduh ebook gratis dan gabung WhatsApp Channel. Dari situ kamu bisa lanjut ke webinar Rp9.000, lalu seminar offline atau konsultasi 1-on-1 sesuai kebutuhanmu. Nggak perlu loncat jauh.</p></div></div>
             </div>
             <div class="faq-item">
-              <button class="faq-q" aria-expanded="false">Apa yang membuat pendekatan ini berbeda?<span class="ic" aria-hidden="true"></span></button>
-              <div class="faq-a"><div class="faq-a-inner"><p>Kami tidak menjual harapan palsu atau klaim berlebihan. Pendekatannya hangat, jujur, dan manusiawi — berbasis pengalaman nyata dan perubahan sudut pandang, bukan teori kosong. Tujuannya menguatkan, bukan menghakimi.</p></div></div>
+              <button class="faq-q" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4">Apa yang membuat pendekatan ini berbeda?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><div class="faq-a-inner"><p>Kami tidak menjual harapan palsu atau klaim berlebihan. Pendekatannya hangat, jujur, dan manusiawi — berbasis pengalaman nyata dan perubahan sudut pandang, bukan teori kosong. Tujuannya menguatkan, bukan menghakimi.</p></div></div>
             </div>
             <div class="faq-item">
-              <button class="faq-q" aria-expanded="false">Seminar offline-nya di mana dan berapa lama?<span class="ic" aria-hidden="true"></span></button>
-              <div class="faq-a"><div class="faq-a-inner"><p>Batch perdana direncanakan di Surabaya, dengan durasi minimal sekitar 2 jam karena materi mental health butuh proses dan kedalaman. Jadwal dan lokasi detail akan diumumkan lewat WhatsApp Channel.</p></div></div>
+              <button class="faq-q" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5">Seminar offline-nya di mana dan berapa lama?<span class="ic" aria-hidden="true"></span></button>
+              <div class="faq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5"><div class="faq-a-inner"><p>Batch perdana direncanakan di Surabaya, dengan durasi minimal sekitar 2 jam karena materi mental health butuh proses dan kedalaman. Jadwal dan lokasi detail akan diumumkan lewat WhatsApp Channel.</p></div></div>
             </div>
           </div>
         </div>
@@ -478,11 +478,13 @@
             <div class="form-fields">
               <div class="field">
                 <label for="lf-name">Nama panggilan</label>
-                <input type="text" id="lf-name" name="name" placeholder="Mau dipanggil siapa?" autocomplete="given-name" required />
+                <input type="text" id="lf-name" name="name" placeholder="Mau dipanggil siapa?" autocomplete="given-name" aria-describedby="lf-name-err" required />
+                <p class="field-error" id="lf-name-err">Tolong isi nama panggilanmu dulu, ya.</p>
               </div>
               <div class="field">
                 <label for="lf-email">Email</label>
-                <input type="email" id="lf-email" name="email" placeholder="nama@email.com" autocomplete="email" required />
+                <input type="email" id="lf-email" name="email" placeholder="nama@email.com" autocomplete="email" aria-describedby="lf-email-err" required />
+                <p class="field-error" id="lf-email-err">Masukkan alamat email yang valid.</p>
               </div>
               <button type="submit" class="btn btn-primary">Kirim Ebook Gratis <span class="arrow" aria-hidden="true">→</span></button>
               <p class="fine">Dengan mendaftar, kamu setuju menerima konten dari Kembali Pulih. Bisa berhenti kapan saja.</p>
@@ -511,24 +513,24 @@
           <p class="tagline">Datang Bahagia, Pulang Bahagia.</p>
         </div>
         <div class="footer-col">
-          <h4>Jelajahi</h4>
+          <p class="footer-title">Jelajahi</p>
           <a href="#tentang">Tentang</a>
           <a href="#pendekatan">Pendekatan</a>
           <a href="#untukkamu">Untuk Kamu</a>
           <a href="#cerita">Cerita</a>
         </div>
         <div class="footer-col">
-          <h4>Program</h4>
+          <p class="footer-title">Program</p>
           <a href="#mulai">Ebook Gratis</a>
           <a href="#program">WhatsApp Channel</a>
           <a href="#program">Webinar Rp9.000</a>
           <a href="#program">Konsultasi 1-on-1</a>
         </div>
         <div class="footer-col">
-          <h4>Terhubung</h4>
+          <p class="footer-title">Terhubung</p>
           <a href="https://instagram.com/kembalipulih_id" data-placeholder>Instagram</a>
           <a href="https://tiktok.com/@kembalipulih_id" data-placeholder>TikTok</a>
-          <a href="#program" data-placeholder>WhatsApp Channel</a>
+          <a href="#program">WhatsApp Channel</a>
           <a href="#faq">FAQ</a>
         </div>
       </div>
@@ -542,7 +544,7 @@
           <a href="https://tiktok.com/@kembalipulih_id" aria-label="TikTok" data-placeholder>
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.7 3.9 4 4.2v3c-1.5.1-2.9-.3-4-1v6.3A6 6 0 1 1 10 9.6v3.2a2.9 2.9 0 1 0 2 2.8V3h4Z"/></svg>
           </a>
-          <a href="#program" aria-label="WhatsApp Channel" data-placeholder>
+          <a href="#program" aria-label="WhatsApp Channel">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 21l2-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
           </a>
         </div>
