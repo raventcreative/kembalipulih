@@ -17,8 +17,12 @@ Dibangun dengan **HTML, CSS, dan JavaScript murni** (tanpa build step) mengikuti
 ├── js/
 │   └── main.js         # Sticky nav, mobile menu, reveal, FAQ, form, dll.
 └── assets/
-    ├── butterfly.svg   # Logo kupu-kupu (currentColor, adaptif terang/gelap)
-    └── favicon.svg     # Favicon
+    ├── logo.png            # Logo lockup resmi (gelap) — untuk background terang
+    ├── logo-light.png      # Logo lockup (ivory) — untuk background gelap
+    ├── butterfly.png       # Ikon kupu-kupu (gelap)
+    ├── butterfly-light.png # Ikon kupu-kupu (ivory) — ornamen di section gelap
+    ├── butterfly-sage.png  # Ikon kupu-kupu (sage) — watermark hero
+    └── favicon.png         # Favicon (kupu-kupu di kotak olive)
 ```
 
 ## Section halaman
